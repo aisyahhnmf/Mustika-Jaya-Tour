@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mustika Jaya Private Travel Services & Event Organizer</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        emerald: {
+                            850: '#064e3b',
+                            900: '#022c22',
+                            950: '#011c15',
+                        },
+                        amber: {
+                            500: '#f59e0b',
+                            600: '#d97706',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Google Fonts Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .hero-bg {
+            background: linear-gradient(rgba(2, 44, 34, 0.75), rgba(1, 28, 21, 0.85)), url('https://images.unsplash.com/photo-1588668214407-6ea9a6d8c272?auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-amber-500 selection:text-white">
+
+    <!-- Header / Navbar -->
+    <header id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-emerald-950/90 backdrop-blur-md border-b border-emerald-800/50 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <!-- Logo -->
+            <a href="#" class="flex items-center space-x-3 group">
+                <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-amber-400 to-amber-600 flex items-center justify-center shadow-lg shadow-amber-500/20 group-hover:scale-105 transition-transform">
+                    <i class="fa-solid fa-compass text-emerald-950 text-xl font-bold"></i>
+                </div>
+                <div>
+                    <span class="block text-lg font-bold tracking-tight text-white leading-tight">Mustika Jaya</span>
+                    <span class="block text-[10px] tracking-widest text-amber-400 uppercase font-medium">Private Travel & EO</span>
+                </div>
+            </a>
+
+            <!-- Desktop Navigation -->
+            <nav class="hidden md:flex items-center space-x-8 text-sm font-medium">
+                <a href="#beranda" class="text-amber-400 hover:text-amber-300 transition-colors">Beranda</a>
+                <a href="#tentang" class="text-slate-200 hover:text-amber-400 transition-colors">Tentang Kami</a>
+                <a href="#jatim" class="text-slate-200 hover:text-amber-400 transition-colors">Jawa Timur</a>
+
+                <a href="#layanan" class="text-slate-200 hover:text-amber-400 transition-colors">Layanan EO</a>
+                <a href="#kontak" class="text-slate-200 hover:text-amber-400 transition-colors">Kontak</a>
+            </nav>
+
+            <!-- CTA Button -->
+            <div class="hidden md:flex items-center space-x-4">
+                <a href="#booking" class="bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-600 hover:to-amber-700 text-emerald-950 font-bold px-5 py-2.5 rounded-xl shadow-lg shadow-amber-500/20 transition-all transform hover:-translate-y-0.5 text-sm flex items-center space-x-2">
+                    <i class="fa-solid fa-calendar-check"></i>
+                    <span>Booking Sekarang</span>
+                </a>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button id="menu-btn" class="md:hidden text-white focus:outline-none p-2 rounded-lg bg-emerald-900/60 border border-emerald-700">
+                <i class="fa-solid fa-bars text-xl"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-emerald-950 border-b border-emerald-800 px-6 py-4 space-y-3">
+            <a href="#beranda" class="block text-amber-400 font-medium py-1">Beranda</a>
+            <a href="#tentang" class="block text-slate-200 hover:text-amber-400 font-medium py-1">Tentang Kami</a>
+            <a href="#jatim" class="block text-slate-200 hover:text-amber-400 font-medium py-1">Destinasi Jawa Timur</a>
+            <a href="#layanan" class="block text-slate-200 hover:text-amber-400 font-medium py-1">Layanan & EO</a>
+            <a href="#kontak" class="block text-slate-200 hover:text-amber-400 font-medium py-1">Kontak</a>
+            <div class="pt-2">
+                <a href="#booking" class="block text-center bg-amber-500 text-emerald-950 font-bold py-2.5 rounded-xl shadow">Booking Sekarang</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="beranda" class="hero-bg min-h-screen flex items-center pt-24 pb-16 px-4 sm:px-6 lg:px-8 text-white relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#f59e0b_1px,transparent_1px)] [background-size:16px_16px]"></div>
+        <div class="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center relative z-10">
+            <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                <div class="inline-flex items-center space-x-2 bg-amber-500/10 border border-amber-500/30 px-4 py-2 rounded-full text-amber-400 text-xs font-semibold uppercase tracking-wider backdrop-blur-md">
+                    <i class="fa-solid fa-crown text-amber-400"></i>
+                    <span>Exclusive & Custom Private Tour Services</span>
+                </div>
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight">
+                    Jelajahi Keindahan <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-400 to-amber-200">Jawa Timur</span> Sesuai Gaya Anda
+                </h1>
+                <p class="text-slate-300 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                    Nikmati perjalanan wisata eksklusif yang dirancang khusus lengkap dengan akomodasi penginapan pilihan terbaik, pemandu profesional, serta layanan Event Organizer handal.
+                </p>
+                <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-4">
+                    <a href="#booking" class="w-full sm:w-auto bg-amber-500 hover:bg-amber-600 text-emerald-950 font-bold px-8 py-4 rounded-xl shadow-xl shadow-amber-500/20 transition-all flex items-center justify-center space-x-3">
+                        <i class="fa-solid fa-paper-plane"></i>
+                        <span>Rencanakan Tour Anda</span>
+                    </a>
+                    <a href="#jatim" class="w-full sm:w-auto bg-emerald-900/80 hover:bg-emerald-900 text-white border border-emerald-700 font-semibold px-8 py-4 rounded-xl backdrop-blur-md transition-all flex items-center justify-center space-x-3">
+                        <i class="fa-solid fa-compass"></i>
+                        <span>Lihat Destinasi</span>
+                    </a>
+                </div>
+                <!-- Quick Stats -->
+                <div class="grid grid-cols-3 gap-4 pt-8 border-t border-emerald-800/80 max-w-lg mx-auto lg:mx-0">
+                    <div>
+                        <p class="text-2xl sm:text-3xl font-extrabold text-amber-400">100%</p>
+                        <p class="text-xs text-slate-400">Custom Itinerary</p>
+                    </div>
+                    <div>
+                        <p class="text-2xl sm:text-3xl font-extrabold text-amber-400">VIP</p>
+                        <p class="text-xs text-slate-400">Private Transport</p>
+                    </div>
+                    <div>
+                        <p class="text-2xl sm:text-3xl font-extrabold text-amber-400">24/7</p>
+                        <p class="text-xs text-slate-400">Professional Guide & EO</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hero Image Card / Highlight with accurate destination images -->
+            <div class="lg:col-span-5 relative">
+                <div class="relative mx-auto max-w-md lg:max-w-none">
+                    <div class="absolute -inset-1.5 bg-gradient-to-r from-amber-500 to-emerald-600 rounded-3xl blur-xl opacity-30 animate-pulse"></div>
+                    <div class="relative bg-emerald-900/40 border border-emerald-700/50 backdrop-blur-xl rounded-3xl p-6 shadow-2xl space-y-6">
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs font-bold uppercase tracking-widest text-amber-400">Destinasi Unggulan</span>
+                            <span class="bg-emerald-800 text-emerald-200 text-xs px-3 py-1 rounded-full font-medium">Paket + Hotel</span>
+                        </div>
+                        <div class="space-y-4">
+                            <div class="group relative overflow-hidden rounded-2xl aspect-[16/9]">
+                                <img src="./image/bromo 6.jpeg" alt="Sunrise Gunung Bromo" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                                <div class="absolute inset-0 bg-gradient-to-t from-emerald-950/90 via-emerald-950/20 to-transparent flex flex-col justify-end p-4">
+                                    <h3 class="text-white font-bold text-lg">Sunrise Bromo</h3>
+                                </div>
+                            </div>
+                            <div class="grid grid-cols-2 gap-3">
+                                <div class="relative overflow-hidden rounded-xl aspect-[4/3] group">
+                                    <img src="./image/client tumpak sewu.jpeg" alt="Air Terjun Tumpak Sewu Viewpoint" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                                    <div class="absolute inset-0 bg-gradient-to-t from-emerald-950/90 to-transparent flex items-end p-3">
+                                        <span class="text-white text-xs font-bold">Tumpak Sewu View</span>
+                                    </div>
+                                </div>
+                                <div class="relative overflow-hidden rounded-xl aspect-[4/3] group">
+                                    <img src="./image/kawah ijen4.jpeg" alt="Kawah Ijen" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                                    <div class="absolute inset-0 bg-gradient-to-t from-emerald-950/90 to-transparent flex items-end p-3">
+                                        <span class="text-white text-xs font-bold">Kawah Ijen</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tentang Kami & Keunggulan -->
+    <section id="tentang" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+                <span class="text-xs font-bold uppercase tracking-widest text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full border border-emerald-200">Tentang Mustika Jaya</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-emerald-950">Mengapa Memilih Layanan Kami?</h2>
+                <p class="text-slate-600 text-base">Kami menghadirkan pengalaman liburan premium yang dirancang khusus untuk kenyamanan, privasi, dan kepuasan maksimal Anda bersama keluarga atau rekan kerja.</p>
+            </div>
+
+            <!-- Grid 4 Keunggulan Utama -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Keunggulan 1 -->
+                <div class="bg-slate-50 border border-slate-200/80 rounded-2xl p-8 hover:shadow-xl hover:border-emerald-600/30 transition-all group">
+                    <div class="w-14 h-14 bg-emerald-900 text-amber-400 rounded-2xl flex items-center justify-center text-2xl mb-6 shadow-md group-hover:bg-amber-500 group-hover:text-emerald-950 transition-colors">
+                        <i class="fa-solid fa-user-shield"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-emerald-950 mb-3">Private & Exclusive</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">Tour tidak digabung dengan rombongan lain. Menjamin kenyamanan, privasi, dan fleksibilitas waktu perjalanan Anda.</p>
+                </div>
+
+                <!-- Keunggulan 2 -->
+                <div class="bg-slate-50 border border-slate-200/80 rounded-2xl p-8 hover:shadow-xl hover:border-emerald-600/30 transition-all group">
+                    <div class="w-14 h-14 bg-emerald-900 text-amber-400 rounded-2xl flex items-center justify-center text-2xl mb-6 shadow-md group-hover:bg-amber-500 group-hover:text-emerald-950 transition-colors">
+                        <i class="fa-solid fa-sliders"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-emerald-950 mb-3">Custom Itinerary</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">Rencana perjalanan dapat disesuaikan sepenuhnya dengan keinginan, minat khusus, serta waktu luang Anda.</p>
+                </div>
+
+                <!-- Keunggulan 3 -->
+                <div class="bg-slate-50 border border-slate-200/80 rounded-2xl p-8 hover:shadow-xl hover:border-emerald-600/30 transition-all group">
+                    <div class="w-14 h-14 bg-emerald-900 text-amber-400 rounded-2xl flex items-center justify-center text-2xl mb-6 shadow-md group-hover:bg-amber-500 group-hover:text-emerald-950 transition-colors">
+                        <i class="fa-solid fa-hotel"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-emerald-950 mb-3">Termasuk Penginapan</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">Paket sudah termasuk akomodasi hotel, villa, atau resort pilihan yang nyaman dan strategis di setiap destinasi.</p>
+                </div>
+
+                <!-- Keunggulan 4 -->
+                <div class="bg-slate-50 border border-slate-200/80 rounded-2xl p-8 hover:shadow-xl hover:border-emerald-600/30 transition-all group">
+                    <div class="w-14 h-14 bg-emerald-900 text-amber-400 rounded-2xl flex items-center justify-center text-2xl mb-6 shadow-md group-hover:bg-amber-500 group-hover:text-emerald-950 transition-colors">
+                        <i class="fa-solid fa-people-group"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-emerald-950 mb-3">Professional Guide & EO</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">Didampingi tour leader berpengalaman serta kru Event Organizer andal untuk kegiatan outbound dan acara spesial.</p>
+                </div>
+            </div>
+
+            <!-- Highlight Unique Value (Innova Reborn, WiFi, Bantal Leher, Makan Siang) -->
+            <div class="mt-12 bg-emerald-950 text-white rounded-3xl p-6 sm:p-8 border border-emerald-900 w-full">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-6">
+                    <div class="min-w-0">
+                        <span class="block text-xs font-bold uppercase tracking-widest text-amber-400">Standar Kenyamanan Perjalanan</span>
+                        <h3 class="text-xl sm:text-2xl font-bold mt-1">Fasilitas Pembeda di Setiap Perjalanan</h3>
+                    </div>
+                    <span class="text-xs text-emerald-200 bg-emerald-900/90 border border-emerald-800 px-3.5 py-1.5 rounded-full shrink-0 self-start sm:self-center">
+                        Dirancang untuk kenyamanan ekstra
+                    </span>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                    <div class="bg-emerald-900/50 border border-emerald-800/80 rounded-2xl p-4 flex items-start space-x-3 min-w-0">
+                        <div class="w-10 h-10 rounded-xl bg-amber-500/15 text-amber-400 flex items-center justify-center shrink-0">
+                            <i class="fa-solid fa-car-side"></i>
+                        </div>
+                        <div class="min-w-0 flex-1">
+                            <h4 class="font-bold text-sm text-white">Armada Innova Reborn</h4>
+                            <p class="text-xs text-slate-300 mt-1 leading-relaxed">Kabin lega dan nyaman untuk perjalanan jarak jauh maupun antardestinasi.</p>
+                        </div>
+                    </div>
+
+                    <div class="bg-emerald-900/50 border border-emerald-800/80 rounded-2xl p-4 flex items-start space-x-3 min-w-0">
+                        <div class="w-10 h-10 rounded-xl bg-amber-500/15 text-amber-400 flex items-center justify-center shrink-0">
+                            <i class="fa-solid fa-wifi"></i>
+                        </div>
+                        <div class="min-w-0 flex-1">
+                            <h4 class="font-bold text-sm text-white">WiFi Perjalanan</h4>
+                            <p class="text-xs text-slate-300 mt-1 leading-relaxed">Tetap terhubung untuk navigasi, komunikasi, atau berbagi momen selama di jalan.</p>
+                        </div>
+                    </div>
+
+                    <div class="bg-emerald-900/50 border border-emerald-800/80 rounded-2xl p-4 flex items-start space-x-3 min-w-0">
+                        <div class="w-10 h-10 rounded-xl bg-amber-500/15 text-amber-400 flex items-center justify-center shrink-0">
+                            <i class="fa-solid fa-couch"></i>
+                        </div>
+                        <div class="min-w-0 flex-1">
+                            <h4 class="font-bold text-sm text-white">Bantal Leher</h4>
+                            <p class="text-xs text-slate-300 mt-1 leading-relaxed">Mendukung waktu istirahat lebih rileks selama perjalanan darat berlangsung.</p>
+                        </div>
+                    </div>
+
+                    <div class="bg-emerald-900/50 border border-emerald-800/80 rounded-2xl p-4 flex items-start space-x-3 min-w-0">
+                        <div class="w-10 h-10 rounded-xl bg-amber-500/15 text-amber-400 flex items-center justify-center shrink-0">
+                            <i class="fa-solid fa-utensils"></i>
+                        </div>
+                        <div class="min-w-0 flex-1">
+                            <h4 class="font-bold text-sm text-white">Termasuk Makan Siang</h4>
+                            <p class="text-xs text-slate-300 mt-1 leading-relaxed">Jadwal makan siang lebih praktis tanpa repot mencari tempat makan di tengah rute.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Destinasi Jawa Timur -->
+    <section id="jatim" class="py-20 bg-emerald-950 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-16">
+                <div class="space-y-4 max-w-2xl">
+                    <span class="text-xs font-bold uppercase tracking-widest text-amber-400 bg-emerald-900 px-3 py-1 rounded-full border border-emerald-800">Eksotisme Jawa Timur</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight">Destinasi Petualangan Jawa Timur</h2>
+                    <p class="text-slate-300 text-base">Jelajahi keajaiban alam pegunungan hingga pesisir eksotis di Jawa Timur dengan fasilitas premium.</p>
+                </div>
+                <div class="mt-6 md:mt-0">
+                    <a href="#booking" class="inline-flex items-center space-x-2 text-amber-400 font-bold hover:text-amber-300 transition-colors">
+                        <span>Pesan Custom Jatim Tour</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Jatim 1: Bromo -->
+                <div class="bg-emerald-900/60 border border-emerald-800 rounded-2xl overflow-hidden group hover:border-amber-500/50 transition-all shadow-lg flex flex-col justify-between">
+                    <div>
+                        <div class="relative h-56 overflow-hidden">
+                            <img src="./image/bromo 5.jpeg" alt="Gunung Bromo Sunrise" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                            <div class="absolute top-3 right-3 bg-amber-500 text-emerald-950 text-xs font-bold px-3 py-1 rounded-full shadow">
+                                Best Seller
+                            </div>
+                            <div class="absolute bottom-3 left-3 bg-emerald-950/80 backdrop-blur-md text-slate-200 text-xs px-2.5 py-1 rounded-lg">
+                                <i class="fa-regular fa-clock text-amber-400 mr-1"></i> 2 Hari 1 Malam
+                            </div>
+                        </div>
+                        <div class="p-6 space-y-3">
+                            <h3 class="text-xl font-bold text-white group-hover:text-amber-400 transition-colors">Gunung Bromo</h3>
+                            <p class="text-slate-300 text-sm leading-relaxed">Nikmati kemegahan panorama matahari terbit berlatar kawah Gunung Bromo, Gunung Batok, dan Gunung Semeru. Berfoto di atap jeep di kawasan Widodaren dan berkuda menuju Kawah Gunung Bromo.</p>
+                        </div>
+                    </div>
+                    <div class="px-6 py-3 flex items-center justify-between gap-3 border-t border-emerald-800/60 mt-6">
+                        <span class="text-xs text-amber-300 font-medium leading-snug"><i class="fa-solid fa-hotel mr-1"></i> Hotel / Villa Bromo</span>
+                        <button onclick="selectDestination('Gunung Bromo')" class="bg-amber-500 hover:bg-amber-600 text-emerald-950 text-xs font-bold px-4 py-2 rounded-xl transition-all shrink-0">Pilih</button>
+                    </div>
+                </div>
+
+                <!-- Jatim 2: Tumpak Sewu -->
+                <div class="bg-emerald-900/60 border border-emerald-800 rounded-2xl overflow-hidden group hover:border-amber-500/50 transition-all shadow-lg flex flex-col justify-between">
+                    <div>
+                        <div class="relative h-56 overflow-hidden">
+                            <img src="./image/tumpak sewu 3.jpeg" alt="Air Terjun Tumpak Sewu Viewpoint" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                            <div class="absolute bottom-3 left-3 bg-emerald-950/80 backdrop-blur-md text-slate-200 text-xs px-2.5 py-1 rounded-lg">
+                                <i class="fa-regular fa-clock text-amber-400 mr-1"></i> Full Adventure
+                            </div>
+                        </div>
+                        <div class="p-6 space-y-3">
+                            <h3 class="text-xl font-bold text-white group-hover:text-amber-400 transition-colors">Air Terjun Tumpak Sewu</h3>
+                            <p class="text-slate-300 text-sm leading-relaxed">Air terjun megah berjuluk Niagara of Indonesia dari panorama viewpoint tebing melingkar yang menakjubkan.</p>
+                        </div>
+                    </div>
+                    <div class="px-6 py-3 flex items-center justify-between border-t border-emerald-800/60 mt-6">
+                        <span class="text-xs text-amber-300 font-medium leading-snug"><i class="fa-solid fa-hotel mr-1"></i> Akomodasi Lumajang/Malang</span>
+                        <button onclick="selectDestination('Air Terjun Tumpak Sewu')" class="bg-amber-500 hover:bg-amber-600 text-emerald-950 text-xs font-bold px-4 py-2 rounded-xl transition-all shrink-0">Pilih</button>
+                    </div>
+                </div>
+
+                <!-- Jatim 3: Kawah Ijen -->
+                <div class="bg-emerald-900/60 border border-emerald-800 rounded-2xl overflow-hidden group hover:border-amber-500/50 transition-all shadow-lg flex flex-col justify-between">
+                    <div>
+                        <div class="relative h-56 overflow-hidden">
+                            <img src="./image/kawah ijen 2.jpeg" alt="Kawah Ijen" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                            <div class="absolute bottom-3 left-3 bg-emerald-950/80 backdrop-blur-md text-slate-200 text-xs px-2.5 py-1 rounded-lg">
+                                <i class="fa-regular fa-clock text-amber-400 mr-1"></i> Scenic Trek
+                            </div>
+                        </div>
+                        <div class="p-6 space-y-3">
+                            <h3 class="text-xl font-bold text-white group-hover:text-amber-400 transition-colors">Kawah Ijen</h3>
+                            <p class="text-slate-300 text-sm leading-relaxed">Saksikan pesona danau kawah berwarna toska yang memukau dari tepi tebing dengan udara pegunungan yang sejuk.</p>
+                        </div>
+                    </div>
+                    <div class="px-6 py-3 flex items-center justify-between gap-3 border-t border-emerald-800/60 mt-6">
+                        <span class="text-xs text-amber-300 font-medium leading-snug"><i class="fa-solid fa-hotel mr-1"></i> Hotel Banyuwangi</span>
+                        <button onclick="selectDestination('Kawah Ijen')" class="bg-amber-500 hover:bg-amber-600 text-emerald-950 text-xs font-bold px-4 py-2 rounded-xl transition-all shrink-0">Pilih</button>
+                    </div>
+                </div>
+
+                <!-- Jatim 4: Pulau Tabuhan -->
+                <div class="bg-emerald-900/60 border border-emerald-800 rounded-2xl overflow-hidden group hover:border-amber-500/50 transition-all shadow-lg flex flex-col justify-between">
+                    <div>
+                        <div class="relative h-56 overflow-hidden">
+                            <img src="./image/pulau tabuhan.jpeg" alt="Pulau Tabuhan" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                            <div class="absolute bottom-3 left-3 bg-emerald-950/80 backdrop-blur-md text-slate-200 text-xs px-2.5 py-1 rounded-lg">
+                                <i class="fa-regular fa-clock text-amber-400 mr-1"></i> Island Tour
+                            </div>
+                        </div>
+                        <div class="p-6 space-y-3">
+                            <h3 class="text-xl font-bold text-white group-hover:text-amber-400 transition-colors">Pulau Tabuhan</h3>
+                            <p class="text-slate-300 text-sm leading-relaxed">Pulau tak berpenghuni dengan pasir putih bersih dan air laut jernih. Surga bagi pecinta snorkeling dan kitesurfing.</p>
+                        </div>
+                    </div>
+                    <div class="px-6 py-3 flex items-center justify-between gap-3 border-t border-emerald-800/60 mt-6">
+                        <span class="text-xs text-amber-300 font-medium leading-snug"><i class="fa-solid fa-hotel mr-1"></i> Resort Pantai</span>
+                        <button onclick="selectDestination('Pulau Tabuhan')" class="bg-amber-500 hover:bg-amber-600 text-emerald-950 text-xs font-bold px-4 py-2 rounded-xl transition-all shrink-0">Pilih</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Layanan Paket & Event Organizer (EO) -->
+    <section id="layanan" class="py-20 bg-slate-100 border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+                <span class="text-xs font-bold uppercase tracking-widest text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full border border-emerald-200">Layanan Profesional</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-emerald-950">Paket Wisata & Event Organizer</h2>
+                <p class="text-slate-600 text-base">Kami tidak hanya menyediakan perjalanan liburan, tetapi juga mengelola berbagai event khusus untuk korporat, komunitas, maupun instansi.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Layanan 1 -->
+                <div class="bg-white border border-slate-200 rounded-2xl p-8 shadow-md hover:shadow-xl transition-all space-y-6">
+                    <div class="w-16 h-16 bg-gradient-to-br from-emerald-800 to-emerald-950 text-amber-400 rounded-2xl flex items-center justify-center text-2xl shadow-lg">
+                        <i class="fa-solid fa-route"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-emerald-950">Custom Private Tour</h3>
+                    <ul class="space-y-3 text-slate-600 text-sm">
+                        <li class="flex items-center space-x-3"><i class="fa-solid fa-check text-amber-500"></i><span>Bebas pilih destinasi Jawa Timur</span></li>
+                        <li class="flex items-center space-x-3"><i class="fa-solid fa-check text-amber-500"></i><span>Kendaraan VIP & Driver berpengalaman</span></li>
+                        <li class="flex items-center space-x-3"><i class="fa-solid fa-check text-amber-500"></i><span>Fleksibel waktu dan aktivitas</span></li>
+                    </ul>
+                </div>
+
+                <!-- Layanan 2 -->
+                <div class="bg-white border border-slate-200 rounded-2xl p-8 shadow-md hover:shadow-xl transition-all space-y-6 relative overflow-hidden">
+                    <div class="absolute top-0 right-0 bg-amber-500 text-emerald-950 text-[10px] font-bold px-4 py-1 rounded-bl-xl uppercase tracking-wider">Favorit</div>
+                    <div class="w-16 h-16 bg-gradient-to-br from-amber-500 to-amber-600 text-emerald-950 rounded-2xl flex items-center justify-center text-2xl shadow-lg">
+                        <i class="fa-solid fa-hotel"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-emerald-950">Paket Lengkap + Penginapan</h3>
+                    <ul class="space-y-3 text-slate-600 text-sm">
+                        <li class="flex items-center space-x-3"><i class="fa-solid fa-check text-amber-500"></i><span>Termasuk hotel bintang / villa pilihan</span></li>
+                        <li class="flex items-center space-x-3"><i class="fa-solid fa-check text-amber-500"></i><span>Tiket masuk seluruh objek wisata</span></li>
+                        <li class="flex items-center space-x-3"><i class="fa-solid fa-check text-amber-500"></i><span>Konsumsi & Dokumentasi perjalanan</span></li>
+                    </ul>
+                </div>
+
+                <!-- Layanan 3 -->
+                <div class="bg-white border border-slate-200 rounded-2xl p-8 shadow-md hover:shadow-xl transition-all space-y-6">
+                    <div class="w-16 h-16 bg-gradient-to-br from-emerald-800 to-emerald-950 text-amber-400 rounded-2xl flex items-center justify-center text-2xl shadow-lg">
+                        <i class="fa-solid fa-campground"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-emerald-950">Outbound & Event Organizer</h3>
+                    <ul class="space-y-3 text-slate-600 text-sm">
+                        <li class="flex items-center space-x-3"><i class="fa-solid fa-check text-amber-500"></i><span>Company gathering & team building</span></li>
+                        <li class="flex items-center space-x-3"><i class="fa-solid fa-check text-amber-500"></i><span>Outbound games, fun games & fasilitator</span></li>
+                        <li class="flex items-center space-x-3"><i class="fa-solid fa-check text-amber-500"></i><span>Gala dinner & entertainment</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formulir Pemesanan Custom Tour (Interactive Booking Inquiry) -->
+    <section id="booking" class="py-20 bg-emerald-950 text-white relative">
+        <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#f59e0b_1px,transparent_1px)] [background-size:16px_16px]"></div>
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-2xl mx-auto mb-16 space-y-4">
+                <span class="text-xs font-bold uppercase tracking-widest text-amber-400 bg-emerald-900 px-3 py-1 rounded-full border border-emerald-800">Custom Inquiry</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight">Formulir Pemesanan Custom Tour</h2>
+                <p class="text-slate-300 text-base">Isi formulir di bawah ini untuk merencanakan liburan impian Anda. Tim kami akan segera menghubungi Anda dengan penawaran terbaik.</p>
+            </div>
+
+            <div class="bg-emerald-900/80 border border-emerald-700 backdrop-blur-xl rounded-3xl p-6 sm:p-10 shadow-2xl">
+                <form id="booking-form" onsubmit="handleBookingSubmit(event)" class="space-y-6">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm font-medium text-slate-200 mb-2">Nama Lengkap *</label>
+                            <input type="text" id="name" required class="w-full bg-emerald-950 border border-emerald-700 rounded-xl px-4 py-3 text-white placeholder-slate-500 focus:outline-none focus:border-amber-500 transition-colors" placeholder="Masukkan nama Anda">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-slate-200 mb-2">Nomor WhatsApp / Telepon *</label>
+                            <input type="tel" id="phone" required class="w-full bg-emerald-950 border border-emerald-700 rounded-xl px-4 py-3 text-white placeholder-slate-500 focus:outline-none focus:border-amber-500 transition-colors" placeholder="Contoh: 081234567890">
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+                        <div>
+                            <label class="block text-sm font-medium text-slate-200 mb-2">Jumlah Peserta *</label>
+                            <select id="participants" required class="w-full bg-emerald-950 border border-emerald-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-amber-500 transition-colors">
+                                <option value="" disabled selected>Pilih jumlah peserta</option>
+                                <option value="1-2 Orang (Couple / VIP)">1-2 Orang (Couple / VIP)</option>
+                                <option value="3-6 Orang (Small Group)">3-6 Orang (Small Group)</option>
+                                <option value="7-15 Orang (Family Group)">7-15 Orang (Family Group)</option>
+                                <option value="> 15 Orang (Corporate / EO)">> 15 Orang (Corporate / EO)</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-slate-200 mb-2">Tanggal Mulai Tour *</label>
+                            <input type="date" id="date" required class="w-full bg-emerald-950 border border-emerald-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-amber-500 transition-colors">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-slate-200 mb-2">Jenis Penginapan *</label>
+                            <select id="accommodation" required class="w-full bg-emerald-950 border border-emerald-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-amber-500 transition-colors">
+                                <option value="" disabled selected>Pilih akomodasi</option>
+                                <option value="Hotel Bintang 3">Hotel Bintang 3</option>
+                                <option value="Hotel Bintang 4 / 5">Hotel Bintang 4 / 5</option>
+                                <option value="Private Villa dengan Kolam Renang">Private Villa dengan Kolam Renang</option>
+                                <option value="Resort Eksklusif / Glamping">Resort Eksklusif / Glamping</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Pilihan Destinasi (Checkbox Group) -->
+                    <div>
+                        <label class="block text-sm font-medium text-slate-200 mb-3">Pilih Destinasi Wisata (Bisa lebih dari satu) *</label>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-3">
+                            <label class="flex items-center space-x-3 bg-emerald-950/60 border border-emerald-700/80 p-3 rounded-xl cursor-pointer hover:border-amber-500 transition-colors">
+                                <input type="checkbox" name="destinations" value="Gunung Bromo" class="destination-checkbox text-amber-500 rounded bg-emerald-900 border-emerald-700 focus:ring-amber-500 h-4 w-4">
+                                <span class="text-sm text-slate-200">Gunung Bromo</span>
+                            </label>
+                            <label class="flex items-center space-x-3 bg-emerald-950/60 border border-emerald-700/80 p-3 rounded-xl cursor-pointer hover:border-amber-500 transition-colors">
+                                <input type="checkbox" name="destinations" value="Air Terjun Tumpak Sewu" class="destination-checkbox text-amber-500 rounded bg-emerald-900 border-emerald-700 focus:ring-amber-500 h-4 w-4">
+                                <span class="text-sm text-slate-200">Tumpak Sewu</span>
+                            </label>
+                            <label class="flex items-center space-x-3 bg-emerald-950/60 border border-emerald-700/80 p-3 rounded-xl cursor-pointer hover:border-amber-500 transition-colors">
+                                <input type="checkbox" name="destinations" value="Kawah Ijen" class="destination-checkbox text-amber-500 rounded bg-emerald-900 border-emerald-700 focus:ring-amber-500 h-4 w-4">
+                                <span class="text-sm text-slate-200">Kawah Ijen</span>
+                            </label>
+                            <label class="flex items-center space-x-3 bg-emerald-950/60 border border-emerald-700/80 p-3 rounded-xl cursor-pointer hover:border-amber-500 transition-colors">
+                                <input type="checkbox" name="destinations" value="Pulau Tabuhan" class="destination-checkbox text-amber-500 rounded bg-emerald-900 border-emerald-700 focus:ring-amber-500 h-4 w-4">
+                                <span class="text-sm text-slate-200">Pulau Tabuhan</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-medium text-slate-200 mb-2">Request Khusus / Catatan Tambahan (Opsional)</label>
+                        <textarea id="notes" rows="4" class="w-full bg-emerald-950 border border-emerald-700 rounded-xl px-4 py-3 text-white placeholder-slate-500 focus:outline-none focus:border-amber-500 transition-colors" placeholder="Sebutkan jika ada kebutuhan khusus untuk outbond, tambahan rute, atau menu makanan tertentu..."></textarea>
+                    </div>
+
+                    <div class="text-center pt-4">
+                        <button type="submit" class="w-full sm:w-auto bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-600 hover:to-amber-700 text-emerald-950 font-bold px-10 py-4 rounded-xl shadow-xl shadow-amber-500/20 transition-all text-base flex items-center justify-center space-x-3 mx-auto">
+                            <i class="fa-solid fa-paper-plane"></i>
+                            <span>Kirim Permintaan Custom Tour</span>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Modal -->
+    <div id="success-modal" class="fixed inset-0 z-50 flex items-center justify-center bg-emerald-950/80 backdrop-blur-md hidden p-4">
+        <div class="bg-white text-slate-800 rounded-3xl max-w-md w-full p-8 text-center space-y-6 shadow-2xl border border-slate-100 transform scale-95 transition-transform" id="modal-content">
+            <div class="w-20 h-20 bg-emerald-100 text-emerald-800 rounded-full flex items-center justify-center text-4xl mx-auto shadow-inner">
+                <i class="fa-solid fa-circle-check"></i>
+            </div>
+            <div class="space-y-2">
+                <h3 class="text-2xl font-bold text-emerald-950">Inquiry Berhasil Dikirim!</h3>
+                <p class="text-slate-600 text-sm leading-relaxed" id="modal-message">
+                    Terima kasih, permintaan custom private tour Anda telah kami terima. Tim Mustika Jaya Travel & EO akan segera menghubungi Anda melalui WhatsApp.
+                </p>
+            </div>
+            <button onclick="closeModal()" class="w-full bg-emerald-900 hover:bg-emerald-950 text-white font-bold py-3.5 rounded-xl transition-all shadow-lg">
+                Tutup & Kembali
+            </button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer id="kontak" class="bg-emerald-950 text-slate-400 border-t border-emerald-900 pt-16 pb-12">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row md:justify-center md:items-start gap-12 md:gap-16 lg:gap-24 mb-12">
+            <!-- Col 1: Brand & Sosmed -->
+            <div class="space-y-4 md:max-w-xs">
+                <div class="flex items-center space-x-3">
+                    <div class="w-10 h-10 rounded-xl bg-amber-500 flex items-center justify-center text-emerald-950 font-bold">
+                        <i class="fa-solid fa-compass text-lg"></i>
+                    </div>
+                    <span class="text-lg font-bold text-white">Mustika Jaya</span>
+                </div>
+                <p class="text-sm leading-relaxed text-slate-300">
+                    Mitra terpercaya untuk perjalanan wisata eksklusif (Custom Private Tour) dan Event Organizer profesional di Jawa Timur.
+                </p>
+                <div class="flex items-center space-x-3 pt-2">
+                    <a href="#" class="w-10 h-10 bg-emerald-900 hover:bg-amber-500 hover:text-emerald-950 text-white rounded-xl flex items-center justify-center transition-colors"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="w-10 h-10 bg-emerald-900 hover:bg-amber-500 hover:text-emerald-950 text-white rounded-xl flex items-center justify-center transition-colors"><i class="fa-brands fa-whatsapp"></i></a>
+                    <a href="#" class="w-10 h-10 bg-emerald-900 hover:bg-amber-500 hover:text-emerald-950 text-white rounded-xl flex items-center justify-center transition-colors"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="w-10 h-10 bg-emerald-900 hover:bg-amber-500 hover:text-emerald-950 text-white rounded-xl flex items-center justify-center transition-colors"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <!-- Col 2: Destinasi Jawa Timur -->
+            <div class="space-y-4 shrink-0">
+                <h4 class="text-white font-bold text-base">Destinasi Jawa Timur</h4>
+                <ul class="space-y-2.5 text-sm">
+                    <li><a href="#jatim" class="hover:text-amber-400 transition-colors">Gunung Bromo & Savana</a></li>
+                    <li><a href="#jatim" class="hover:text-amber-400 transition-colors">Air Terjun Tumpak Sewu</a></li>
+                    <li><a href="#jatim" class="hover:text-amber-400 transition-colors">Kawah Ijen Danau Toska</a></li>
+                    <li><a href="#jatim" class="hover:text-amber-400 transition-colors">Pulau Tabuhan Banyuwangi</a></li>
+                </ul>
+            </div>
+
+            <!-- Col 3: Hubungi Kami -->
+            <div class="space-y-4 md:max-w-xs">
+                <h4 class="text-white font-bold text-base">Hubungi Kami</h4>
+                <ul class="space-y-3 text-sm text-slate-300">
+                    <li class="flex items-start space-x-3">
+                        <i class="fa-solid fa-location-dot text-amber-400 mt-1"></i>
+                        <span>rumahku paling indah</span>
+                    </li>
+                    <li class="flex items-center space-x-3">
+                        <i class="fa-solid fa-phone text-amber-400"></i>
+                        <span>+62 812-3456-7890 (nomor cantik asoyy)</span>
+                    </li>
+                    <li class="flex items-center space-x-3">
+                        <i class="fa-solid fa-envelope text-amber-400"></i>
+                        <span>info@mustikajayatravel.com</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 border-t border-emerald-900 text-center text-xs text-slate-500">
+            <p>&copy; 2026 Mustika Jaya Private Travel Services & Event Organizer. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript Interactivity -->
+    <script>
+        // Toggle Mobile Menu
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu on link click
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Navbar Scroll Effect
+        window.addEventListener('scroll', () => {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('shadow-xl', 'bg-emerald-950/95');
+            } else {
+                navbar.classList.remove('shadow-xl');
+            }
+        });
+
+        // Function to select destination and scroll to booking form
+        function selectDestination(destinationName) {
+            const checkboxes = document.querySelectorAll('.destination-checkbox');
+            checkboxes.forEach(cb => {
+                if (cb.value === destinationName) {
+                    cb.checked = true;
+                }
+            });
+            
+            // Scroll to booking form
+            const bookingSection = document.getElementById('booking');
+            bookingSection.scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Handle Booking Form Submission
+        function handleBookingSubmit(event) {
+            event.preventDefault();
+            
+            const name = document.getElementById('name').value;
+            const phone = document.getElementById('phone').value;
+            const participants = document.getElementById('participants').value;
+            const date = document.getElementById('date').value;
+            const accommodation = document.getElementById('accommodation').value;
+            
+            // Get selected destinations
+            const selectedDestinations = [];
+            document.querySelectorAll('.destination-checkbox:checked').forEach(cb => {
+                selectedDestinations.push(cb.value);
+            });
+
+            if (selectedDestinations.length === 0) {
+                alert('Silakan pilih minimal 1 destinasi wisata terlebih dahulu.');
+                return;
+            }
+
+            // Update modal text with user details summary
+            const modalMessage = document.getElementById('modal-message');
+            modalMessage.innerHTML = `Terima kasih <b>${name}</b>!<br>Permintaan Private Tour Anda untuk <b>${participants}</b> pada tanggal <b>${date}</b> dengan akomodasi <b>${accommodation}</b> dan destinasi (${selectedDestinations.join(', ')}) telah berhasil terkirim. Tim kami akan segera menghubungi Anda melalui WhatsApp di nomor <b>${phone}</b>.`;
+
+            // Show success modal
+            const modal = document.getElementById('success-modal');
+            modal.classList.remove('hidden');
+        }
+
+        // Close Modal Function
+        function closeModal() {
+            const modal = document.getElementById('success-modal');
+            modal.classList.add('hidden');
+            document.getElementById('booking-form').reset();
+        }
+    </script>
+</body>
+</html>
